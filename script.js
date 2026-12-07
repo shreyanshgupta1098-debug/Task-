@@ -1,11 +1,7 @@
-// ================= ELEMENT SELECTION =================
-
 const navbar = document.querySelector(".navbar");
 const navLinks = document.querySelectorAll(".nav-links a");
 const sections = document.querySelectorAll("main section");
 
-
-// ================= NAVBAR SCROLL EFFECT =================
 
 window.addEventListener("scroll", () => {
 
@@ -17,8 +13,6 @@ window.addEventListener("scroll", () => {
 
 });
 
-
-// ================= ACTIVE NAVIGATION =================
 
 const sectionObserver = new IntersectionObserver((entries) => {
 
@@ -51,10 +45,6 @@ const sectionObserver = new IntersectionObserver((entries) => {
 sections.forEach(section => {
     sectionObserver.observe(section);
 });
-
-
-// ================= BACK TO TOP BUTTON =================
-
 const topButton = document.createElement("button");
 
 topButton.innerHTML = "↑";
@@ -62,9 +52,6 @@ topButton.classList.add("back-to-top");
 topButton.setAttribute("aria-label", "Back to top");
 
 document.body.appendChild(topButton);
-
-
-// Show button while scrolling
 
 window.addEventListener("scroll", () => {
 
@@ -77,8 +64,6 @@ window.addEventListener("scroll", () => {
 });
 
 
-// Scroll to top
-
 topButton.addEventListener("click", () => {
 
     window.scrollTo({
@@ -88,9 +73,6 @@ topButton.addEventListener("click", () => {
 
 });
 
-
-// ================= DYNAMIC COPYRIGHT YEAR =================
-
 const footerText = document.querySelector(".footer p:last-child");
 
 if (footerText) {
@@ -99,8 +81,5 @@ if (footerText) {
         `© ${new Date().getFullYear()} Advit Tripathi. All Rights Reserved.`;
 
 }
-
-
-// ================= CONSOLE MESSAGE =================
 
 console.log("Advit's Portfolio Loaded Successfully!");
