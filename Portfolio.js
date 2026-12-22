@@ -4,8 +4,8 @@ themeBtn.addEventListener("click", function() {
     document.body.classList.toggle("light");
 
     if (document.body.classList.contains("light")) {
-        themeBtn.innerText = "🌙 Dark Mode";
+        themeBtn.innerText = "☾";
     } else {
-        themeBtn.innerText = "☀ Light Mode";
+        themeBtn.innerText = "☀";
     }
 });

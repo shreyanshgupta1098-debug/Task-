@@ -6,11 +6,11 @@ themeBtn.addEventListener("click", function() {
 
     if (document.body.classList.contains("dark")) {
 
-        themeBtn.innerText = "☀ Light Mode";
+        themeBtn.innerText = "☀";
 
     } else {
 
-        themeBtn.innerText = "🌙 Dark Mode";
+        themeBtn.innerText = "☾";
 
     }
 
